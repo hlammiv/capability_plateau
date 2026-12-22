@@ -33,6 +33,8 @@ python -m venv .venv
 .venv/bin/python scripts/make_star_comparison.py
 .venv/bin/python scripts/make_pinnacle_star_curves.py
 .venv/bin/python scripts/make_quops_comparison.py
+.venv/bin/python scripts/make_fh_curves.py --fault-model worst
+.venv/bin/python scripts/make_fh_figure.py
 .venv/bin/python -m pytest -q
 ```
 
@@ -86,6 +88,8 @@ using the same counted geometry; it is not a finite-buffer execution schedule.
 - `capability/star.py` and `star_states.py`: STAR preparation, RUS, and capability model.
 - `capability/all_to_all.py`: sequential Clifford+φ on Pinnacle with a STAR station.
 - `scripts/fit_synthesis.py` and `check_synthesis_accumulation.py`: synthesis calibration and checks.
+- `fh_capability/`: Fermi-Hubbard capability (Trotter and qubitization) on top of the modules above; see
+  [the Fermi-Hubbard note](docs/fh_capability.md).
 
 ## STAR scope
 

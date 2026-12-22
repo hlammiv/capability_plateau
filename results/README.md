@@ -12,5 +12,7 @@ Current entry points produce:
 - `pbc_comparison_v2/`: supported PBC architectures and an explicitly optimistic bound.
 - `architecture_audit_v3/`: current layout, circuit, and resource checks.
 - `synthesis_fit.json` and `synthesis_accumulation.json`: synthesis inputs and finite validation.
+- `fh_curves_worst.json`: Fermi-Hubbard capability curves (headline, worst-case fault bias); `fh_curves_rescaled.json`
+  and `fh_curves_quops.json` are the ideal-mitigation and QUOPS-rule sensitivities (`docs/fh_capability.md`).
 
 Git commit `9e5b00a` preserves the retired layered model, its baseline, and its figures.

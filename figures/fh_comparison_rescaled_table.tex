@@ -1,0 +1,12 @@
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ & & \multicolumn{1}{c}{Direct} & \multicolumn{3}{c}{STAR} & \multicolumn{2}{c}{Full fault tolerance} \\
+\cmidrule(lr){3-3}\cmidrule(lr){4-6}\cmidrule(l){7-8}
+Hardware & Algorithm & Plateau $m$ & Crossover $N$ & Plateau $m$ & $N$ at plateau & Crossover $N$ & $m$ at $N=10^6$ \\
+\midrule
+2D grid & Trotter (Strang) & $\leq 16$ & 19{,}965 & 30 & 283{,}300 & 66{,}646 & 100 \\
+2D grid & Qubitization & none & -- & -- & -- & 47{,}012 & 81 \\
+All-to-all & Trotter (Strang) & $\leq 16$ & 1{,}519 & 36 & 117{,}411 & 4{,}156 & 210 \\
+All-to-all & Qubitization & none & -- & -- & -- & 2{,}976 & 156 \\
+\bottomrule
+\end{tabular}
